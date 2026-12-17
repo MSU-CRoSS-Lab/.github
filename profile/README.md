@@ -35,4 +35,4 @@ We welcome motivated students at all levels. See our [openings page](https://www
 
 ---
 
-*Directed by [Dr. Weitian Wang](https://www.montclair.edu/profilepages/view_profile.php?username=wangw), Associate Professor, School of Computing, MSU.*
+*Directed by [Dr. Weitian Wang](https://www.montclair.edu/faculty-staff/weitian-wang), Associate Professor, School of Computing, MSU.*
